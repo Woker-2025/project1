@@ -1,0 +1,7 @@
+# 数据采集实验
+# 采集时间: 2026-05-29 22:34:52
+# 采样率: 1000 Hz
+# ADC位数: 24 bit
+# 参考电压: 3.3 V
+"# 数据格式: timestamp, adc_code"
+timestamp,adc_code
